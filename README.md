@@ -68,7 +68,7 @@ Only about 3% of customers (2,801 of 93,358) ordered more than once. Because of 
 | Loyal Repeaters | 2+ orders, recent | 1,543 | 264.28 | 2.14 |
 | Lapsed Repeaters | 2+ orders, not recent | 1,258 | 254.87 | 2.08 |
 
-**Key finding:** The biggest opportunity is the 22,290 "Warm" one-time buyers (recent, above-median spend). There are about 8 times more of them than repeaters, and they spend almost as much per customer (R$ 232 vs R$ 255-264). This supports the cohort result from a second angle: the core challenge is getting first-time buyers to come back.
+**Key finding:** About 97% of customers (90,557 of 93,358) bought only once, so the real question is which of them are worth winning back. The strongest group is the 22,290 "Warm" one-time buyers (recent, above-median spend): there are about 8 times more of them than all repeaters (2,801), and they spend almost as much per customer (R$ 232 vs R$ 255-264). The 23,377 "Dormant" buyers are the weakest target: their last order is old and their average spend is only R$ 47. Together with the cohort result, this points to the same problem from two angles: very few first-time buyers come back.
 
 **Why it matters:** Marketing budget is limited. Segmenting one-time buyers shows where effort is most likely to pay off. Converting even a small share of the Warm group would meaningfully grow the repeat customer base.
 
